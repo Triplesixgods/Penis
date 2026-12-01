@@ -1,0 +1,25 @@
+{
+  "id": "universal-item-editor",
+  "name": "Universal Item Editor",
+  "description": "In-game editor for existing items on a local LocalExile server.",
+  "version": "0.1.0",
+  "compatibleClientVersions": ["0.7.1-beta"],
+  "kind": "feature",
+  "depends": ["Game"],
+  "assembly": "universal-item-editor.dll",
+  "enabled": true,
+  "nativeClient": {
+    "required": true,
+    "sdkVersionRange": ">=1.3.0 <1.4.0",
+    "supportedBuilds": ["3.29.3c", "3.29.3d"],
+    "assembly": "universal-item-editor.Client.dll",
+    "payloadDir": "client",
+    "overlays": ["Metadata/UI/Mods/UniversalItemEditor.ui"],
+    "serverHalf": {
+      "id": "universal-item-editor",
+      "minVersion": "0.1.0",
+      "supportsGracefulFallback": false,
+      "channelName": "universal-item-editor"
+    }
+  }
+}

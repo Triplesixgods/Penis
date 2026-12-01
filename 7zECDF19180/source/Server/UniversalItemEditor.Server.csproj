@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>universal-item-editor</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="UniversalItemEditor.Tests" />
+    <Compile Include="../Shared/*.cs" />
+    <ProjectReference Include="$(LocalExileRoot)/Modules/Core/Game/Game.csproj" />
+    <ProjectReference Include="$(LocalExileRoot)/src/GameServer.Gateway/GameServer.Gateway.csproj" />
+    <ProjectReference Include="$(ClientExtenderRoot)/src/LocalExile.Client.ServerBridge/LocalExile.Client.ServerBridge.csproj" />
+  </ItemGroup>
+</Project>
